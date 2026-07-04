@@ -1,0 +1,15 @@
+.DS_Store
+*.swp
+*.swo
+.env
+.env.*
+
+# 由 install-skills.sh 生成的 symlink，克隆后自行安装
+.cursor/skills/
+.claude/skills/
+
+# Cursor 本地状态
+.cursor/hooks/state/
+
+# 可选：二进制报告（源文件为 .md）
+# *.docx

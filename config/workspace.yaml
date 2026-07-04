@@ -1,0 +1,33 @@
+# 工作区配置
+
+root: .
+index: index.md
+
+paths:
+  industries: industries/
+  knowledge: knowledge/
+  reports: reports/
+  tasks: tasks/
+  skills: skills/
+  workflow: tasks/running/
+  sources: knowledge/references/
+  synthesis: knowledge/summaries/
+
+search:
+  tool: rg
+  default_flags: "-n --no-heading"
+  paths:
+    - industries/
+    - knowledge/
+    - reports/
+    - skills/
+
+report_naming:
+  daily: "reports/daily/{date}-{industry}-daily.md"
+  weekly: "reports/weekly/{date}-{industry}-weekly.md"
+  monthly: "reports/monthly/{date}-{industry}-monthly.md"
+  deep_research: "reports/deep-research/{date}-{slug}.md"
+
+task_naming:
+  pending: "tasks/pending/{date}-task-{slug}.md"
+  done: "tasks/done/{date}-task-{slug}.md"

@@ -1,0 +1,42 @@
+# 信息源配置（Agent 外部搜索参考）
+
+web_query:
+  # 打开 URL、读页面、竞品官网/公告 → 优先 kimi-webbridge
+  priority: kimi-webbridge, firecrawl, web-search-prime, built-in
+  webbridge_daemon: http://127.0.0.1:10086
+  skill_ref: kimi-webbridge  # ~/.claude/skills/kimi-webbridge/SKILL.md
+
+web_search:
+  # 广泛关键词搜索、无具体 URL 时使用
+  priority: firecrawl, web-search-prime, built-in
+  domains_whitelist:
+    - coindesk.com
+    - theblock.co
+    - decrypt.co
+    - cointelegraph.com
+    - binance.com
+    - okx.com
+    - bybit.com
+
+github:
+  orgs:
+    - binance
+    - okx
+  topics:
+    - crypto-exchange
+    - defi
+    - prediction-market
+
+rss:
+  # 可选：用户自行添加 feed URL
+  feeds: []
+
+news_keywords:
+  crypto:
+    - crypto exchange
+    - binance
+    - copy trading
+    - prediction market
+    - gamefi
+
+importance_threshold: 6  # 1-10，News Skill 筛选阈值
